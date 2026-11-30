@@ -1,6 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://pagosacontainerhome.com/</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://pagosacontainerhome.com/explore</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://pagosacontainerhome.com/crews</loc><lastmod>2026-11-04</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://pagosacontainerhome.com/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pagosacontainerhome.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pagosacontainerhome.com/es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pagosacontainerhome.com/"/>
+  </url>
+  <url>
+    <loc>https://pagosacontainerhome.com/es</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pagosacontainerhome.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pagosacontainerhome.com/es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pagosacontainerhome.com/"/>
+  </url>
+  <url>
+    <loc>https://pagosacontainerhome.com/explore</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pagosacontainerhome.com/explore"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pagosacontainerhome.com/es/explorar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pagosacontainerhome.com/explore"/>
+  </url>
+  <url>
+    <loc>https://pagosacontainerhome.com/es/explorar</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pagosacontainerhome.com/explore"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pagosacontainerhome.com/es/explorar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pagosacontainerhome.com/explore"/>
+  </url>
+  <url>
+    <loc>https://pagosacontainerhome.com/crews</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pagosacontainerhome.com/crews"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pagosacontainerhome.com/es/cuadrillas"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pagosacontainerhome.com/crews"/>
+  </url>
+  <url>
+    <loc>https://pagosacontainerhome.com/es/cuadrillas</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pagosacontainerhome.com/crews"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pagosacontainerhome.com/es/cuadrillas"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pagosacontainerhome.com/crews"/>
+  </url>
 </urlset>

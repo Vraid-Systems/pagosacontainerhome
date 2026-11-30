@@ -30,7 +30,7 @@ npx wrangler dev
 
 If you already have the repo, run `git fetch origin && git switch <branch-name>` instead of cloning.
 
-Then open http://localhost:8787. The pages to check are `/`, `/crews`, `/explore`, `/guide` and `/llms.txt`. Edits to files in `public/` show up on refresh, and changes to `worker.js` reload automatically.
+Then open http://localhost:8787. The pages to check are `/`, `/crews`, `/explore`, `/guide`, their Spanish twins under `/es`, and `/llms.txt`. Edits to files in `public/` show up on refresh, and changes to `worker.js` reload automatically.
 
 The static pages in `public/` (`crews.html`, `explore.html`, `guide.html`) also open straight from disk in a browser if you only need to look at one of them.
 
@@ -49,10 +49,27 @@ Branch builds on Cloudflare don't get a public preview URL (`preview_urls` is of
 
 - **AI agents:** `/llms.txt` is a plain-text fact sheet for AI assistants, generated in `worker.js` (`LLMS_TXT`) so it always carries the current `BOOKING_URL`. The home page also has schema.org `VacationRental` JSON-LD. Both repeat facts from the page copy, so update them together. `public/robots.txt` allows all crawlers and sets Cloudflare Content Signals (`search=yes, ai-input=yes, ai-train=yes`); `public/sitemap.xml` lists the home page.
 
+## Spanish pages
+
+The site has a full Spanish version for Spanish-speaking guests and work crews. Every English page has a Spanish twin, and each pair links to the other with `hreflang` tags and an English/Español switch:
+
+| English | Spanish | Lives in |
+|---|---|---|
+| `/` | `/es` | `HTML` and `HTML_ES` in `worker.js` |
+| `/crews` | `/es/cuadrillas` | `public/crews.html`, `public/es/cuadrillas.html` |
+| `/explore` | `/es/explorar` | `public/explore.html`, `public/es/explorar.html` |
+| `/guide` | `/es/guia` | `public/guide.html`, `public/es/guia.html` |
+
+- **Change both languages in the same commit.** Any fact that changes on an English page (prices, internet, rules, the EV charger date, places in the guidebook) changes on its Spanish twin too, plus `/llms.txt` and the JSON-LD.
+- Spanish copy uses informal *tú* and Latin American Spanish that reads fine in Mexico, the US Southwest and South America. Metric goes next to imperial where it helps (60 m², 18 °C).
+- Spanish "Check dates and book" buttons link to Airbnb with `?locale=es-419`, which opens the Spanish listing on es.airbnb.com. The Airbnb listing has its own Spanish title and description; keep it in step too.
+- `public/sitemap.xml` lists both languages with `xhtml:link` alternates.
+
 ## How the Worker behaves
 
 - Serves the page at `/` with `cache-control: public, max-age=300`.
 - `www.pagosacontainerhome.com` 301s to the bare domain.
+- `/es` serves the Spanish home page (`HTML_ES`); `/es/` 301s to `/es`.
 - Any other path 302s to `/`.
 - Both hostnames are Custom Domains, declared in `wrangler.jsonc`.
 - Real files in `public/` are served directly and never hit the Worker, except `/video/*`: static assets ignore HTTP Range requests and iPhone Safari won't play MP4 without them, so `wrangler.jsonc` routes video through `worker.js`, which answers ranges itself.
