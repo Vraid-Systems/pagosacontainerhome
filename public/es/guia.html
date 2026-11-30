@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual de la casa | Pagosa Container Home</title>
+<meta name="description" content="Llegada, manual de la casa y salida para los huéspedes de Pagosa Container Home.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://pagosacontainerhome.com/es/guia">
+<link rel="alternate" hreflang="en" href="https://pagosacontainerhome.com/guide">
+<link rel="alternate" hreflang="es" href="https://pagosacontainerhome.com/es/guia">
+<link rel="alternate" hreflang="x-default" href="https://pagosacontainerhome.com/guide">
+<meta property="og:title" content="Manual de la casa | Pagosa Container Home">
+<meta property="og:description" content="La llegada, cómo funciona la casa y la salida. Guarda esta página para tu estancia.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pagosacontainerhome.com/es/guia">
+<meta property="og:locale" content="es_419">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://pagosacontainerhome.com/photos/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2C5F7C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='8' width='28' height='16' rx='1' fill='%232C5F7C'/%3E%3Cpath d='M7 10v12M11 10v12M15 10v12M19 10v12M23 10v12M27 10v12' stroke='%23F6F7F4' stroke-opacity='.35'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@700;800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --container: #2C5F7C;
+    --container-dk: #214A61;
+    --steel: #5F6B72;
+    --pine: #3E5641;
+    --snow: #F6F7F4;
+    --ink: #1C2125;
+    --plate: #E3A33B;
+    --rule: #C9CFD2;
+    --soft: #3A4247;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--snow); color: var(--ink); font: 400 1.0625rem/1.6 "IBM Plex Sans", system-ui, sans-serif; }
+  a { color: var(--container); }
+  a:focus-visible { outline: 3px solid var(--plate); outline-offset: 3px; }
+  .wrap { max-width: 52rem; margin: 0 auto; padding: 0 1rem; }
+  img { display: block; max-width: 100%; height: auto; }
+
+  /* Header: a short container-side band */
+  .top {
+    color: var(--snow);
+    background:
+      repeating-linear-gradient(90deg, rgba(255,255,255,.07) 0 14px, rgba(0,0,0,.10) 14px 18px, rgba(255,255,255,0) 18px 30px, rgba(0,0,0,.18) 30px 34px),
+      linear-gradient(180deg, var(--container) 0%, var(--container-dk) 100%);
+    border-bottom: 10px solid var(--ink);
+  }
+  .top .wrap { padding-top: 1.25rem; padding-bottom: clamp(2rem, 6vw, 3.25rem); }
+  .home { color: var(--snow); opacity: .85; font-size: .95rem; text-decoration: none; }
+  .home:hover { opacity: 1; text-decoration: underline; }
+  .kicker { font: 700 1rem/1.2 "Big Shoulders Stencil Display", sans-serif; letter-spacing: .08em; opacity: .85; margin: 2rem 0 .4rem; }
+  h1 { font: 800 clamp(3rem, 11vw, 6rem)/.88 "Big Shoulders Stencil Display", sans-serif; text-transform: uppercase; margin: 0 0 1rem; }
+  .lede { font-size: clamp(1.05rem, 2.2vw, 1.2rem); max-width: 34rem; margin: 0; }
+
+  /* Jump links */
+  .jump { position: sticky; top: 0; z-index: 5; background: var(--snow); border-bottom: 1px solid var(--rule); }
+  .jump ul { list-style: none; margin: 0 auto; padding: .55rem 1rem; max-width: 52rem; display: flex; gap: .4rem; overflow-x: auto; scrollbar-width: none; }
+  .jump ul::-webkit-scrollbar { display: none; }
+  .jump a { display: block; white-space: nowrap; text-decoration: none; color: var(--ink); font-size: .9rem; font-weight: 500; padding: .35rem .7rem; border: 1px solid var(--rule); border-radius: 999px; background: #fff; }
+  .jump a:hover { border-color: var(--container); color: var(--container); }
+
+  /* Sections */
+  section { padding: clamp(2.25rem, 6vw, 3.5rem) 0; border-bottom: 1px solid var(--rule); scroll-margin-top: 3.25rem; }
+  section:last-of-type { border-bottom: 0; }
+  h2 { font: 800 clamp(2rem, 6vw, 2.9rem)/1 "Big Shoulders Stencil Display", sans-serif; color: var(--container-dk); margin: 0 0 1rem; }
+  h3 { font-size: 1.1rem; font-weight: 600; margin: 1.75rem 0 .4rem; }
+  p { margin: 0 0 1rem; }
+  .measure { max-width: 38rem; }
+  .why { color: var(--soft); font-size: .97rem; }
+
+  /* The one-line tip for each topic */
+  .rule {
+    display: flex; gap: .75rem; align-items: flex-start;
+    background: #fff; border: 1px solid var(--rule); border-left: 5px solid var(--pine); border-radius: 3px;
+    padding: .9rem 1rem; margin: 0 0 1.25rem; max-width: 40rem; font-weight: 500; font-size: 1.08rem; line-height: 1.45;
+  }
+  .rule.amber { border-left-color: var(--plate); }
+  .rule .tag {
+    flex: none; font: 700 .8rem/1 "Big Shoulders Stencil Display", sans-serif; letter-spacing: .08em;
+    color: var(--pine); border: 1px solid var(--pine); padding: .3rem .4rem .25rem; border-radius: 2px; margin-top: .15rem;
+  }
+
+  figure { margin: 1.25rem 0 1.5rem; }
+  figure img { border-radius: 3px; background: #DDE1E2; }
+  figcaption { font-size: .88rem; color: var(--soft); margin-top: .45rem; }
+  .pair { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+  .pair figure { margin: 0; }
+
+  ul.list, ol.list { margin: 0 0 1rem; padding-left: 1.25rem; max-width: 38rem; }
+  .list li { margin-bottom: .45rem; }
+
+  /* Check-out checklist, tappable */
+  .checks { list-style: none; padding: 0; margin: 0 0 1.25rem; max-width: 38rem; }
+  .checks li { border-bottom: 1px solid var(--rule); }
+  .checks label { display: flex; gap: .8rem; align-items: flex-start; padding: .8rem .25rem; cursor: pointer; }
+  .checks input { width: 1.35rem; height: 1.35rem; margin: .15rem 0 0; accent-color: var(--container); flex: none; }
+  .checks input:checked + span { color: var(--steel); text-decoration: line-through; text-decoration-color: var(--steel); }
+  .note { font-size: .92rem; color: var(--soft); }
+
+  .modes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; max-width: 40rem; margin: 0 0 1.25rem; }
+  .modes div { background: #fff; border: 1px solid var(--rule); border-radius: 3px; padding: .8rem .9rem; }
+  .modes b { display: block; font-size: .95rem; margin-bottom: .2rem; }
+  .modes span { font-size: .92rem; color: var(--soft); }
+
+  footer { background: var(--ink); color: #C9CFD2; padding: 2rem 0; font-size: .9rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 2rem; }
+  footer a { color: var(--snow); }
+
+  @media (max-width: 640px) {
+    .pair, .modes { grid-template-columns: 1fr; }
+    figure.narrow img { max-width: 260px; }
+  }
+  @media print {
+    .jump, .noprint { display: none !important; }
+    body { background: #fff; font-size: 11pt; }
+    .top { background: none; color: var(--ink); border-bottom: 3px solid var(--ink); }
+    .home { display: none; }
+    section { padding: 1rem 0; }
+    figure, .rule, .modes div, .checks li, .pair { break-inside: avoid; }
+    h2, h3 { break-after: avoid; }
+    figure img { max-height: 2.2in; width: auto; }
+    .rule .tag { background: none; color: var(--ink); border: 1px solid var(--ink); }
+    .checks input { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    footer { background: none; color: var(--ink); }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="home" href="/es">&larr; pagosacontainerhome.com</a>
+    <a class="home" href="/guide" hreflang="en" lang="en" style="margin-left:1rem">English</a>
+    <p class="kicker">MANUAL PARA HUÉSPEDES</p>
+    <h1>Manual de<br>la casa</h1>
+    <p class="lede">Todo lo que necesitas desde la llegada hasta la salida. La casa es sencilla, pero aquí algunas cosas funcionan diferente. Guarda esta página en favoritos durante tu estancia.</p>
+  </div>
+</header>
+
+<nav class="jump" aria-label="Secciones">
+  <ul>
+    <li><a href="#arrive">Llegada</a></li>
+    <li><a href="#water">Agua para beber</a></li>
+    <li><a href="#heat">Calefacción y A/C</a></li>
+    <li><a href="#sink">Fregadero</a></li>
+    <li><a href="#trash">Basura</a></li>
+    <li><a href="#leaving">Salida</a></li>
+  </ul>
+</nav>
+
+<main>
+  <section id="arrive">
+    <div class="wrap">
+      <h2>Llegada</h2>
+      <ul class="list">
+        <li><b>Llegada autónoma.</b> Tu código de puerta llega en los mensajes de tu reserva. Solo funciona durante tu estancia.</li>
+        <li><b>Dirección.</b> La dirección exacta está en tu reserva, no en este sitio web.</li>
+        <li><b>Estacionamiento.</b> Estaciónate en la explanada de grava. Hay espacio para hasta seis vehículos y los remolques son bienvenidos.</li>
+        <li><b>Los horarios de llegada y salida</b> están en la confirmación de tu reserva.</li>
+        <li><b>Wi-Fi.</b> El nombre de la red y la contraseña llegan con tu reserva. Funciona con internet satelital Starlink, no con la torre celular local, así que sigue funcionando cuando se cae la señal celular en la zona. Si tu teléfono no tiene señal, activa las llamadas por Wi-Fi para llamar y enviar mensajes.</li>
+        <li><b>Cámara.</b> Una cámara exterior vigila la entrada, el cargador eléctrico y el interruptor eléctrico principal. Está encendida todo el tiempo y graba solo video, sin audio. No ve el frente de la casa y no hay cámaras adentro.</li>
+      </ul>
+      <h3>Reglas de la casa</h3>
+      <ul class="list">
+        <li>No se permite fumar, ni adentro ni afuera.</li>
+        <li>Hasta dos perros. No se permiten otras mascotas.</li>
+        <li>Para reservar debes tener 21 años o más.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="water">
+    <div class="wrap">
+      <h2>Agua para beber</h2>
+      <p class="rule"><span class="tag">TIP</span><span>La llavecita cromada del fregadero de la cocina tiene el agua buena. Úsala para beber y cocinar.</span></p>
+      <figure>
+        <img src="/photos/guide/ro.webp" width="1000" height="692" alt="Fregadero de la cocina con una llave negra alta y, a su derecha, una llave cromada pequeña de ósmosis inversa marcada con un círculo ámbar">
+        <figcaption>La llave del círculo está filtrada por ósmosis inversa.</figcaption>
+      </figure>
+      <p class="measure why">El agua de la llave principal es segura, pero sabe mal. La llave de ósmosis inversa la filtra, así que usa esa para beber, para el café y para cocinar. La llave principal está bien para lavar.</p>
+    </div>
+  </section>
+
+  <section id="heat">
+    <div class="wrap">
+      <h2>Calefacción y A/C</h2>
+      <p class="rule"><span class="tag">TIP</span><span>Los minisplits son la forma fácil de calentar y enfriar la casa. Las barras de calor pueden quedarse en 64&deg;F (18&deg;C).</span></p>
+
+      <div class="pair">
+        <figure>
+          <img src="/photos/guide/minisplit.webp" width="1000" height="600" alt="Minisplit blanco montado en lo alto de una pared de machimbre">
+          <figcaption>Uno de los tres minisplits, en lo alto de la pared.</figcaption>
+        </figure>
+        <figure class="narrow">
+          <img src="/photos/guide/remote.webp" width="800" height="1000" alt="Control remoto del minisplit en su soporte de pared junto a un apagador">
+          <figcaption>El control de un minisplit en su soporte de pared.</figcaption>
+        </figure>
+      </div>
+
+      <h3>Minisplits: usa estos</h3>
+      <p class="measure">Hay tres minisplits: uno en cada habitación y uno en el espacio principal. Cambian la temperatura más rápido y con más eficiencia que las barras de calor. Usa el control para elegir el modo y la temperatura.</p>
+      <div class="modes">
+        <div><b>Pon los tres en el mismo modo</b><span>Pon todos los minisplits en calor, o todos en frío. No funcionan si unos están en calor y otros en frío.</span></div>
+        <div><b>Dales 5 minutos</b><span>Después de cambiar entre calor y frío, pueden tardar unos cinco minutos en empezar a soltar aire caliente o frío. Es normal.</span></div>
+      </div>
+
+      <h3>Barras de calor: déjalas en 64&deg;F (18&deg;C)</h3>
+      <figure>
+        <img src="/photos/guide/heatbar.webp" width="1000" height="417" alt="Barra de calor eléctrica, larga y blanca, montada en lo alto de la pared cerca del techo, marcada en ámbar">
+        <figcaption>La barra de calor eléctrica, en lo alto de la pared cerca del techo.</figcaption>
+      </figure>
+      <div class="pair">
+        <div>
+          <p class="measure">Las barras blancas largas cerca del techo son calentadores eléctricos de resistencia. Tardan más que los minisplits en cambiar la temperatura y gastan mucha más electricidad.</p>
+          <p class="measure"><b>Sus termostatos de pared están en 64&deg;F (18&deg;C).</b> Por favor déjalos así. Si cambias alguno, regrésalo a 64&deg;F antes de irte.</p>
+        </div>
+        <figure class="narrow">
+          <img src="/photos/guide/thermostat.webp" width="700" height="700" alt="Termostato digital blanco y pequeño en la pared de machimbre junto al refrigerador">
+          <figcaption>Un termostato de las barras de calor. Déjalo en 64&deg;F.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="sink">
+    <div class="wrap">
+      <h2>Fregadero</h2>
+      <p class="rule amber"><span class="tag">POR FAVOR</span><span>Deja el colador en el desagüe del fregadero de la cocina y vacíalo en la basura.</span></p>
+      <p class="measure why">La casa tiene fosa séptica. El colador atrapa restos de comida que de otro modo taparían el séptico, harían que se regresara a la casa o que oliera mal. La grasa y el aceite también van a la basura.</p>
+    </div>
+  </section>
+
+  <section id="trash">
+    <div class="wrap">
+      <h2>Basura</h2>
+      <p class="measure">Si se llena la basura de la cocina, hay un bote grande adicional en la caseta de la bomba: el pequeño edificio metálico a la derecha de la casa, viéndola desde la entrada.</p>
+      <figure>
+        <img src="/photos/guide/pumphouse.webp" width="1200" height="477" alt="La casa vista desde la entrada de grava, con la pequeña caseta de lámina galvanizada a su derecha junto al risco de roca, marcada en ámbar">
+        <figcaption>La caseta de la bomba, marcada, junto al risco.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="leaving">
+    <div class="wrap">
+      <h2>Salida</h2>
+      <p class="measure">La hora de salida está en tu reserva. Antes de irte:</p>
+      <ul class="checks">
+        <li><label><input type="checkbox"><span>Si cambiaste algún termostato de las barras de calor, regrésalo a <b>64&deg;F</b>.</span></label></li>
+        <li><label><input type="checkbox"><span>Vacía el colador del fregadero en la basura y vuelve a ponerlo en el desagüe.</span></label></li>
+        <li><label><input type="checkbox"><span>Si la basura de la cocina está llena, ciérrala en una bolsa y ponla en el bote grande de la <b>caseta de la bomba</b>.</span></label></li>
+        <li><label><input type="checkbox"><span><b>De noviembre a abril:</b> deja el minisplit del <b>espacio principal</b> encendido, en modo <b>calor</b> a <b>66&deg;F</b>, y apaga los minisplits de las dos habitaciones. <b>De mayo a octubre:</b> apaga los tres.</span></label></li>
+        <li><label><input type="checkbox"><span>Cierra las cortinas.</span></label></li>
+        <li><label><input type="checkbox"><span>Asegúrate de que la puerta de entrada quede cerrada con llave.</span></label></li>
+      </ul>
+      <p class="note noprint">Toca cada punto para marcarlo. No se guarda ni se envía nada.</p>
+      <p class="measure">Gracias por quedarte con nosotros. Si algo se rompió o se acabó, avísanos en los mensajes de tu reserva para arreglarlo antes del siguiente huésped.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Permiso de Renta Vacacional del Condado de Archuleta VRP-26-0400</span>
+    <span><a href="/es">pagosacontainerhome.com</a> &middot; <a href="/es/explorar">Guía de la zona</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
