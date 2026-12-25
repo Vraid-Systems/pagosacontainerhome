@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Casa contenedor en Pagosa Springs | Pagosa Container Home</title>
+<title>Casa contenedor en Pagosa Springs | 2 habitaciones cerca de Wolf Creek, se aceptan perros</title>
 <meta name="description" content="Casa contenedor de acero de 60 m² en un acre al oeste de Pagosa Springs, Colorado. Estacionamiento para remolques, cargador Nivel 2 para autos eléctricos, internet Starlink de 80-100 Mbps, cielos oscuros y se aceptan perros. Condado de Archuleta VRP-26-0400.">
 <meta property="og:title" content="Pagosa Container Home: casa contenedor en Pagosa Springs">
 <meta property="og:description" content="Una casa contenedor de acero en un acre de pinos ponderosa, al oeste de Pagosa Springs. Espacio para el remolque, los perros y la laptop.">
@@ -23,7 +23,7 @@
 <link rel="alternate" hreflang="es" href="https://pagosacontainerhome.com/es">
 <link rel="alternate" hreflang="x-default" href="https://pagosacontainerhome.com/">
 <link rel="alternate" type="text/markdown" href="/llms.txt" title="Ficha técnica para agentes de IA (en inglés)">
-<link rel="preload" as="image" href="/photos/driveway-view-800.webp" imagesrcset="/photos/driveway-view-800.webp 800w, /photos/driveway-view-1600.webp 1600w" imagesizes="(max-width: 760px) 100vw, 50vw">
+<link rel="preload" as="image" href="/photos/exterior-front-800.webp" imagesrcset="/photos/exterior-front-800.webp 800w, /photos/exterior-front-1600.webp 1600w" imagesizes="(max-width: 760px) 100vw, 32rem">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@700;800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
@@ -66,7 +66,11 @@
     border-bottom: 10px solid var(--ink);
     overflow: hidden;
   }
-  .hero .wrap { padding-top: clamp(3rem, 9vw, 7rem); padding-bottom: clamp(3rem, 8vw, 6rem); }
+  .hero .wrap {
+    padding-top: clamp(3rem, 6vw, 5rem); padding-bottom: clamp(3rem, 6vw, 5rem);
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: center;
+  }
+  .hero-photo { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 15%; border: 6px solid var(--ink); border-radius: 3px; }
   .markings {
     display: flex; flex-wrap: wrap; gap: .25rem 1.75rem;
     font: 700 1rem/1.2 "Big Shoulders Stencil Display", sans-serif;
@@ -74,7 +78,7 @@
   }
   .markings span { white-space: nowrap; }
   h1 {
-    font: 800 clamp(3.4rem, 13vw, 9.5rem)/.86 "Big Shoulders Stencil Display", sans-serif;
+    font: 800 clamp(3.4rem, 9vw, 7.6rem)/.86 "Big Shoulders Stencil Display", Impact, "Arial Narrow", sans-serif;
     letter-spacing: .01em; margin: 0 0 1.75rem; text-transform: uppercase;
   }
   .langsw { position: absolute; top: 1rem; right: 1rem; margin: 0; font-size: .95rem; z-index: 1; }
@@ -247,6 +251,9 @@
   @media (prefers-reduced-motion: reduce) { .shot img { transition: none; } }
 
   @media (max-width: 760px) {
+    .hero .wrap { grid-template-columns: 1fr; gap: 1.75rem; padding-top: 3.25rem; }
+    .hero-photo { order: -1; aspect-ratio: 16 / 10; }
+    h1 { font-size: clamp(3.4rem, 18vw, 6rem); }
     .gear, .where { grid-template-columns: 1fr; gap: 0; }
     .where { gap: 2rem; }
     .plate { padding: 2rem 1.25rem 1.5rem; }
@@ -261,6 +268,7 @@
 <header class="hero">
   <p class="langsw"><a href="/" hreflang="en" lang="en">English</a></p>
   <div class="wrap">
+    <div>
     <p class="markings" aria-label="2 habitaciones, 2 baños, hasta 4 huéspedes, 60 metros cuadrados, 1 acre">
       <span>2 HAB / 2 BAÑOS</span><span>4 HUÉSPEDES</span><span>60 M²</span><span>1 ACRE</span>
     </p>
@@ -268,6 +276,8 @@
     <p class="lede">Una casa contenedor de acero en un acre de pinos ponderosa, al oeste de Pagosa Springs. Espacio para el remolque, los perros y la laptop.</p>
     <a class="book" href="https://www.airbnb.com/rooms/1801771072829548696?locale=es-419">Ver fechas y reservar</a>
     <p class="bookline">Llegada autónoma. La dirección exacta llega con tu reserva.</p>
+    </div>
+    <img class="hero-photo" src="/photos/exterior-front-800.webp" srcset="/photos/exterior-front-800.webp 800w, /photos/exterior-front-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 32rem" width="1600" height="1200" alt="Casa contenedor de acero color arena al sol de la tarde, con una terraza baja al frente, puerta de entrada con cerradura de teclado, y pinos y una meseta a lo lejos a la izquierda" fetchpriority="high" decoding="async">
   </div>
 </header>
 
@@ -280,12 +290,12 @@
         <figure class="shot big" style="grid-area:h"><button type="button" data-full="/photos/driveway-view-1600.webp" aria-label="Abrir foto: Subiendo por la entrada, con la vista"><img src="/photos/driveway-view-800.webp" srcset="/photos/driveway-view-800.webp 800w, /photos/driveway-view-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" width="1600" height="1200" alt="Casa contenedor color arena al final de una amplia entrada de grava, con la caseta metálica de la bomba al lado, pinos ponderosa y montañas a lo lejos bajo un cielo azul" decoding="async"></button><figcaption>Subiendo por la entrada, con la vista</figcaption></figure>
         <figure class="shot tall" style="grid-area:k"><button type="button" data-full="/photos/kitchen-dining-1600.webp" aria-label="Abrir foto: Cocina y comedor"><img src="/photos/kitchen-dining-800.webp" srcset="/photos/kitchen-dining-800.webp 800w, /photos/kitchen-dining-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 25vw" width="1065" height="1600" alt="Cocina con gabinetes blancos estilo shaker, refrigerador de acero inoxidable, estufa y microondas, y una mesa de comedor para cuatro" decoding="async"></button><figcaption>Cocina y comedor</figcaption></figure>
         <figure class="shot" style="grid-area:l"><button type="button" data-full="/photos/living-room-1600.webp" aria-label="Abrir foto: Sala"><img src="/photos/living-room-800.webp" srcset="/photos/living-room-800.webp 800w, /photos/living-room-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 25vw" width="1600" height="1205" alt="Sala con un futón azul, manta estampada y tapiz tejido en la pared, y el pasillo hacia una habitación" decoding="async"></button><figcaption>Sala</figcaption></figure>
-        <figure class="shot" style="grid-area:m"><button type="button" data-full="/photos/living-dining-1600.webp" aria-label="Abrir foto: Espacio principal"><img src="/photos/living-dining-800.webp" srcset="/photos/living-dining-800.webp 800w, /photos/living-dining-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 25vw" width="1600" height="1205" alt="Espacio principal con mesa de comedor, futón y paredes blancas de machimbre" loading="lazy" decoding="async"></button><figcaption>Espacio principal</figcaption></figure>
+        <figure class="shot" style="grid-area:m"><button type="button" data-full="/photos/turquoise-door-1600.webp" aria-label="Abrir foto: Puertas turquesa en el espacio principal"><img src="/photos/turquoise-door-800.webp" srcset="/photos/turquoise-door-800.webp 800w, /photos/turquoise-door-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 25vw" width="1600" height="1200" alt="Puerta blanca de cinco paneles con los paneles pintados de turquesa y una perilla negra" loading="lazy" decoding="async"></button><figcaption>Puertas turquesa en el espacio principal</figcaption></figure>
         <figure class="shot" style="grid-area:b"><button type="button" data-full="/photos/bedroom-1-1600.webp" aria-label="Abrir foto: Habitación uno, cama king"><img src="/photos/bedroom-1-800.webp" srcset="/photos/bedroom-1-800.webp 800w, /photos/bedroom-1-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 25vw" width="1600" height="1205" alt="Habitación con cama king, colcha estampada y un baño al otro lado de la puerta" loading="lazy" decoding="async"></button><figcaption>Habitación uno, cama king</figcaption></figure>
         <figure class="shot" style="grid-area:c"><button type="button" data-full="/photos/bedroom-2-1600.webp" aria-label="Abrir foto: Habitación dos, cama king"><img src="/photos/bedroom-2-800.webp" srcset="/photos/bedroom-2-800.webp 800w, /photos/bedroom-2-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 25vw" width="1600" height="1205" alt="Segunda habitación con cama king, colcha estampada y un minisplit en la pared" loading="lazy" decoding="async"></button><figcaption>Habitación dos, cama king</figcaption></figure>
         <figure class="shot" style="grid-area:e"><button type="button" data-full="/photos/bathroom-1600.webp" aria-label="Abrir foto: Baño"><img src="/photos/bathroom-800.webp" srcset="/photos/bathroom-800.webp 800w, /photos/bathroom-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 25vw" width="1600" height="1205" alt="Baño con bañera y ducha, lavabo y ventana" loading="lazy" decoding="async"></button><figcaption>Baño</figcaption></figure>
         <figure class="shot" style="grid-area:f"><button type="button" data-full="/photos/bedroom-2-detail-1600.webp" aria-label="Abrir foto: Detalles de la habitación dos"><img src="/photos/bedroom-2-detail-800.webp" srcset="/photos/bedroom-2-detail-800.webp 800w, /photos/bedroom-2-detail-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 25vw" width="1600" height="1205" alt="Tres canastas tejidas colgadas en la pared de machimbre sobre la cama" loading="lazy" decoding="async"></button><figcaption>Detalles de la habitación dos</figcaption></figure>
-        <figure class="shot big" style="grid-area:g"><button type="button" data-full="/photos/turquoise-door-1600.webp" aria-label="Abrir foto: Puertas turquesa en el espacio principal"><img src="/photos/turquoise-door-800.webp" srcset="/photos/turquoise-door-800.webp 800w, /photos/turquoise-door-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" width="1600" height="1200" alt="Puerta blanca de cinco paneles con los paneles pintados de turquesa y una perilla negra" loading="lazy" decoding="async"></button><figcaption>Puertas turquesa en el espacio principal</figcaption></figure>
+        <figure class="shot big" style="grid-area:g"><button type="button" data-full="/photos/living-dining-1600.webp" aria-label="Abrir foto: Espacio principal"><img src="/photos/living-dining-800.webp" srcset="/photos/living-dining-800.webp 800w, /photos/living-dining-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" width="1600" height="1205" alt="Espacio principal con mesa de comedor, futón y paredes blancas de machimbre" loading="lazy" decoding="async"></button><figcaption>Espacio principal</figcaption></figure>
         <figure class="shot big" style="grid-area:x"><button type="button" data-full="/photos/exterior-front-1600.webp" aria-label="Abrir foto: La puerta de entrada y la terraza"><img src="/photos/exterior-front-800.webp" srcset="/photos/exterior-front-800.webp 800w, /photos/exterior-front-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" width="1600" height="1200" alt="Casa contenedor de acero color arena al sol de la tarde, con una terraza baja al frente, puerta de entrada con cerradura de teclado, y pinos y una meseta a lo lejos a la izquierda" loading="lazy" decoding="async"></button><figcaption>La puerta de entrada y la terraza</figcaption></figure>
         <figure class="shot big" style="grid-area:d"><button type="button" data-full="/photos/exterior-deck-1600.webp" aria-label="Abrir foto: La terraza, con el risco detrás"><img src="/photos/exterior-deck-800.webp" srcset="/photos/exterior-deck-800.webp 800w, /photos/exterior-deck-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" width="1600" height="1205" alt="Terraza larga y baja a un costado de la casa, patio de grava y un risco de roca con pinos detrás" loading="lazy" decoding="async"></button><figcaption>La terraza, con el risco detrás</figcaption></figure>
       </div>
@@ -317,7 +327,7 @@
         </div>
         <div>
           <h3>Trabajo remoto</h3>
-          <p>Internet satelital Starlink de 80 a 100 Mbps de bajada y de 15 a 50 de subida, suficiente para videollamadas, más un terreno tranquilo sin nadie arriba. No depende de la torre celular local, así que el Wi-Fi sigue funcionando cuando se cae la señal celular en la zona, y tu teléfono puede seguir llamando y enviando mensajes con llamadas por Wi-Fi. Entre semana es fácil encontrar fechas.</p>
+          <p>Internet satelital Starlink de 80 a 100 Mbps de bajada y de 15 a 50 de subida, suficiente para videollamadas, más un terreno tranquilo sin nadie arriba. No depende de la torre celular local, así que el Wi-Fi sigue funcionando cuando se cae la señal celular en la zona, y tu teléfono puede seguir llamando y enviando mensajes con llamadas por Wi-Fi.</p>
         </div>
         <div>
           <h3>Perros</h3>
