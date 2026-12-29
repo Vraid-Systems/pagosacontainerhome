@@ -61,7 +61,7 @@ const LLMS_TXT = (booking) => `# Pagosa Container Home
 
 - Guests must be 21 or older to book
 - No smoking, inside or out
-- Up to two dogs; no other pets
+- Up to two dogs; no other pets. Dog towels are under the sinks in the primary and secondary bathrooms
 
 ## Location and access
 
