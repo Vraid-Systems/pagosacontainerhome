@@ -36,6 +36,7 @@ const LLMS_TXT = (booking) => `# Pagosa Container Home
 - Full kitchen, stocked for cooking and baking: pots and pans, bakeware, utensils, plenty of spices and everyday basics
 - Washer and dryer
 - Heat and air conditioning: mini-split heat pumps in each bedroom and the main room, plus electric backup heat
+- Natural light: sun most of the day, winter included; the main room and both bedrooms are bright with the shades open
 - Internet: Starlink, 80-100 Mbps download, 15-50 Mbps upload, independent of local cell towers
 - Deck
 - Built by Custom Container Living, Double Duo model (two joined steel shipping containers)
